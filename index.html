@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ooty Family Retreat 2026 — A Journey to the Nilgiris</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --forest: #2d4a3e;
+    --moss: #4a7c59;
+    --sage: #7aab8a;
+    --mist: #c8ddd1;
+    --cream: #fdf8f2;
+    --warm: #f5efe6;
+    --gold: #c9933a;
+    --copper: #a3622a;
+    --charcoal: #2c2c2a;
+    --muted: #6b6b68;
+    --light: #e8f0ec;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background:
+      linear-gradient(to bottom, rgba(20,38,30,0.55) 0%, rgba(20,38,30,0.3) 60%, rgba(253,248,242,1) 100%),
+      url('https://images.unsplash.com/photo-1598282145685-ef8cc27cd534?w=1600&q=80') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem 1.5rem 6rem;
+    position: relative;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(201,147,58,0.9);
+    color: #fff;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 0.45rem 1.2rem;
+    border-radius: 2rem;
+    margin-bottom: 1.8rem;
+    font-weight: 500;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.6rem, 6vw, 5rem);
+    color: #fff;
+    line-height: 1.12;
+    max-width: 800px;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: #f0d9b5;
+  }
+
+  .hero-sub {
+    color: rgba(255,255,255,0.85);
+    font-size: 1.05rem;
+    font-weight: 300;
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 2.4rem;
+  }
+
+  .hero-dates {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 3rem;
+  }
+
+  .hero-date-pill {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    padding: 0.6rem 1.4rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+
+  .scroll-hint svg { width: 20px; height: 20px; }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(6px); }
+  }
+
+  /* ── INTRO STRIP ── */
+  .intro-strip {
+    background: var(--forest);
+    color: #fff;
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+
+  .intro-strip p {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .intro-strip strong { color: #f0d9b5; font-weight: 500; }
+
+  /* ── OVERVIEW CARDS ── */
+  .overview {
+    padding: 4rem 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    color: var(--forest);
+    margin-bottom: 2.5rem;
+    line-height: 1.25;
+  }
+
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
+  }
+
+  .stat-card {
+    background: var(--warm);
+    border: 1px solid var(--mist);
+    border-radius: 16px;
+    padding: 1.8rem 1.4rem;
+    text-align: center;
+  }
+
+  .stat-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: var(--forest);
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .stat-label { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+  /* ── ITINERARY DAYS ── */
+  .itinerary { padding: 0 1.5rem 5rem; max-width: 1100px; margin: 0 auto; }
+
+  .day-block {
+    margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .day-block:nth-child(even) .day-content { order: 2; }
+  .day-block:nth-child(even) .day-visual { order: 1; }
+
+  @media (max-width: 768px) {
+    .day-block { grid-template-columns: 1fr; }
+    .day-block:nth-child(even) .day-content { order: unset; }
+    .day-block:nth-child(even) .day-visual { order: unset; }
+  }
+
+  .day-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .day-number {
+    width: 56px; height: 56px;
+    background: var(--forest);
+    color: #f0d9b5;
+    border-radius: 50%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .day-meta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--forest);
+    line-height: 1.2;
+  }
+
+  .day-meta p {
+    font-size: 0.8rem;
+    color: var(--gold);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 0.2rem;
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 1.8rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 6px;
+    bottom: 6px;
+    width: 1.5px;
+    background: var(--mist);
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 1.4rem;
+    padding-bottom: 1.4rem;
+    border-bottom: 1px dashed var(--mist);
+  }
+
+  .timeline-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.5rem;
+    top: 6px;
+    width: 10px; height: 10px;
+    background: var(--gold);
+    border-radius: 50%;
+    border: 2px solid var(--cream);
+    box-shadow: 0 0 0 1.5px var(--gold);
+  }
+
+  .timeline-time {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 0.2rem;
+  }
+
+  .timeline-activity {
+    font-size: 0.97rem;
+    color: var(--charcoal);
+    line-height: 1.55;
+    font-weight: 400;
+  }
+
+  .timeline-activity a {
+    color: var(--moss);
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px dashed var(--sage);
+  }
+
+  .timeline-activity a:hover { color: var(--forest); border-color: var(--forest); }
+
+  /* ── PLACE CARDS ── */
+  .day-visual { display: flex; flex-direction: column; gap: 1.2rem; }
+
+  .place-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--mist);
+    background: #fff;
+    transition: transform 0.2s;
+  }
+
+  .place-card:hover { transform: translateY(-3px); }
+
+  .place-img {
+    width: 100%; height: 200px;
+    object-fit: cover;
+    display: block;
+    background: var(--mist);
+  }
+
+  .place-img-placeholder {
+    width: 100%; height: 200px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem;
+  }
+
+  .place-info { padding: 1.2rem 1.4rem; }
+
+  .place-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--forest);
+    margin-bottom: 0.5rem;
+  }
+
+  .place-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 0.8rem;
+  }
+
+  .place-meta { display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; }
+
+  .star-row { color: #e0a030; font-size: 0.85rem; }
+
+  .tag {
+    display: inline-block;
+    background: var(--light);
+    color: var(--moss);
+    font-size: 0.7rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 2rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+  }
+
+  .maps-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.78rem;
+    color: var(--gold);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    margin-top: 0.4rem;
+  }
+
+  .maps-link:hover { border-color: var(--gold); }
+
+  /* ── REVIEW QUOTES ── */
+  .review-quote {
+    background: var(--warm);
+    border-left: 3px solid var(--gold);
+    padding: 0.9rem 1.1rem;
+    border-radius: 0 10px 10px 0;
+    margin-top: 0.8rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  .review-quote strong { color: var(--charcoal); font-style: normal; font-size: 0.75rem; }
+
+  /* ── TRAVEL TIPS ── */
+  .tips-section {
+    background: var(--forest);
+    padding: 4rem 1.5rem;
+    color: #fff;
+  }
+
+  .tips-inner { max-width: 1000px; margin: 0 auto; }
+
+  .tips-section .section-title { color: #f0d9b5; margin-bottom: 2rem; }
+
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.2rem;
+  }
+
+  .tip-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px;
+    padding: 1.4rem 1.3rem;
+  }
+
+  .tip-icon { font-size: 1.6rem; margin-bottom: 0.7rem; }
+  .tip-title { font-weight: 500; font-size: 0.95rem; margin-bottom: 0.4rem; color: #f0d9b5; }
+  .tip-text { font-size: 0.82rem; color: rgba(255,255,255,0.72); line-height: 1.65; }
+
+  /* ── ROUTE STRIP ── */
+  .route-strip {
+    padding: 3.5rem 1.5rem;
+    background: var(--warm);
+    text-align: center;
+  }
+
+  .route-inner { max-width: 900px; margin: 0 auto; }
+
+  .route-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0;
+    margin-top: 2rem;
+  }
+
+  .route-stop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .route-dot {
+    width: 14px; height: 14px;
+    background: var(--gold);
+    border-radius: 50%;
+    border: 3px solid var(--cream);
+    box-shadow: 0 0 0 2px var(--gold);
+  }
+
+  .route-stop-name {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--forest);
+    text-align: center;
+    max-width: 80px;
+  }
+
+  .route-arrow {
+    width: 50px; height: 2px;
+    background: var(--mist);
+    position: relative;
+    flex-shrink: 0;
+    margin: 0 4px;
+    margin-bottom: 1rem;
+  }
+
+  .route-arrow::after {
+    content: '';
+    position: absolute;
+    right: -1px;
+    top: -4px;
+    border: 5px solid transparent;
+    border-left-color: var(--sage);
+  }
+
+  @media (max-width: 600px) {
+    .route-arrow { width: 24px; }
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    font-size: 0.82rem;
+    line-height: 1.7;
+  }
+
+  footer strong { color: #f0d9b5; }
+
+  /* ── UTILITY ── */
+  .divider { height: 1px; background: var(--mist); max-width: 1100px; margin: 0 auto 4rem; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-in { animation: fadeUp 0.7s ease both; }
+  .fade-in-2 { animation: fadeUp 0.7s 0.15s ease both; }
+  .fade-in-3 { animation: fadeUp 0.7s 0.3s ease both; }
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="badge">Family Getaway · April 2026</div>
+  <h1 class="fade-in">A Journey to the <em>Queen of Hill Stations</em></h1>
+  <p class="hero-sub fade-in-2">Four magical days in the misty Nilgiris — waterfalls, tea estates, rolling meadows, and memories to last a lifetime.</p>
+  <div class="hero-dates fade-in-3">
+    <span class="hero-date-pill">📅 17–20 April 2026</span>
+    <span class="hero-date-pill">📍 Ooty, Tamil Nadu</span>
+    <span class="hero-date-pill">👨‍👩‍👧‍👦 Family Trip</span>
+  </div>
+  <div class="scroll-hint">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M7 10l5 5 5-5"/>
+    </svg>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- ═══ INTRO STRIP ═══ -->
+<div class="intro-strip">
+  <p>
+    Nestled at <strong>2,240 metres above sea level</strong>, Ooty (Udhagamandalam) is the crown jewel of the Western Ghats. Home to shimmering lakes, cascading waterfalls, ancient tea estates, and misty Shola forests, it has been captivating travellers since the British made it their summer retreat. Your 4-day family itinerary is thoughtfully curated to blend natural wonders, cultural experiences, and unhurried togetherness.
+  </p>
+</div>
+
+<!-- ═══ OVERVIEW ═══ -->
+<section class="overview">
+  <div class="section-label">Trip at a glance</div>
+  <h2 class="section-title">Your Nilgiris Adventure</h2>
+  <div class="overview-grid">
+    <div class="stat-card">
+      <div class="stat-icon">🌄</div>
+      <div class="stat-num">4</div>
+      <div class="stat-label">Days of Discovery</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">📍</div>
+      <div class="stat-num">6</div>
+      <div class="stat-label">Iconic Destinations</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🏔️</div>
+      <div class="stat-num">2,240m</div>
+      <div class="stat-label">Above Sea Level</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🌿</div>
+      <div class="stat-num">~540km</div>
+      <div class="stat-label">Total Journey</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ROUTE STRIP ═══ -->
+<div class="route-strip">
+  <div class="route-inner">
+    <div class="section-label">The Road Ahead</div>
+    <h2 class="section-title" style="font-size:1.6rem; margin-bottom:0;">Hosur → Mysore → Bandipur → Ooty → Home</h2>
+    <div class="route-line">
+      <div class="route-stop"><div class="route-dot"></div><div class="route-stop-name">Hosur<br><small style="color:var(--muted)">Start</small></div></div>
+      <div class="route-arrow"></div>
+      <div class="route-stop"><div class="route-dot"></div><div class="route-stop-name">Mysore<br><small style="color:var(--muted)">Breakfast</small></div></div>
+      <div class="route-arrow"></div>
+      <div class="route-stop"><div class="route-dot"></div><div class="route-stop-name">Bandipur<br><small style="color:var(--muted)">Forest</small></div></div>
+      <div class="route-arrow"></div>
+      <div class="route-stop"><div class="route-dot"></div><div class="route-stop-name">Ooty<br><small style="color:var(--muted)">Base Camp</small></div></div>
+      <div class="route-arrow"></div>
+      <div class="route-stop"><div class="route-dot"></div><div class="route-stop-name">Bengaluru<br><small style="color:var(--muted)">Return</small></div></div>
+    </div>
+  </div>
+</div>
+
+<div style="height:3rem;"></div>
+
+<!-- ═══ ITINERARY ═══ -->
+<section class="itinerary">
+
+  <div class="section-label" style="padding-left:0;">Day by Day</div>
+  <h2 class="section-title">Your Complete Itinerary</h2>
+
+  <!-- DAY 1 -->
+  <div class="day-block">
+    <div class="day-content">
+      <div class="day-header">
+        <div class="day-number">01</div>
+        <div class="day-meta">
+          <h2>The Grand Departure</h2>
+          <p>Friday · 17 April 2026</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">6:00 AM</div>
+          <div class="timeline-activity">🚌 <strong>Departure</strong> — An early morning start as the family sets off, the city still quiet and the road full of promise.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">8:30 AM</div>
+          <div class="timeline-activity">🍽️ <strong>Breakfast in Mysore</strong> — Stop at the Palace City for a warm South Indian breakfast. Mysore's idli, vada and filter coffee are legendary. A wonderful start to the journey.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">9:30 AM</div>
+          <div class="timeline-activity">🌿 <strong>Through Bandipur Forest</strong> — A scenic non-stop drive through the Bandipur Tiger Reserve. Keep your eyes peeled — elephants, spotted deer and peacocks are frequent visitors along this wildlife corridor. Windows down, cameras ready!</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Mid-morning</div>
+          <div class="timeline-activity">☕ <strong>Tea Break Near Forest Entry</strong> — Pause at the forest edge for a steaming chai and deep breaths of Nilgiri-scented air. This is where the altitude begins to work its magic.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Afternoon</div>
+          <div class="timeline-activity">🏡 <strong>Arrive & Lunch at Venue</strong> — Settle in, refresh, and enjoy a hearty lunch. Let the cool mountain air welcome you.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Post-lunch</div>
+          <div class="timeline-activity">💧 <strong><a href="https://maps.app.goo.gl/nfjEHcimkcE1hAgK8" target="_blank">Pykara Waterfalls</a></strong> — Your first taste of Ooty's natural splendour. Two majestic cascades — 55m and 61m high — tumbling through dense shola forest. A short forest walk leads to the viewpoint.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Evening</div>
+          <div class="timeline-activity">🌅 <strong>Back to Stay</strong> — Unwind with evening activities at your guesthouse. Stargazing, board games, bonfires — the Nilgiris nights are something else entirely.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-visual">
+      <div class="place-card">
+        <div class="place-img-placeholder" style="background: linear-gradient(135deg, #4a7c59 0%, #2d4a3e 100%);">
+          <img src="https://images.unsplash.com/photo-1622308644420-b20142dc993c?w=600&q=80" alt="Bandipur Forest" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">Bandipur National Park Corridor</div>
+          <div class="place-desc">One of India's premier tiger reserves, the Bandipur corridor is a UNESCO-recognised biodiversity hotspot. The drive through is often the highlight of the Ooty journey itself.</div>
+          <div class="place-meta">
+            <span class="star-row">★★★★★</span>
+            <span class="tag">Wildlife</span>
+            <span class="tag">Scenic Drive</span>
+          </div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-placeholder" style="background:#c8ddd1; overflow:hidden; height:200px;">
+          <img src="https://images.unsplash.com/photo-1598282145685-ef8cc27cd534?w=600&q=80" alt="Pykara Waterfalls" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">Pykara Waterfalls</div>
+          <div class="place-desc">Originating from the sacred Mukurthi Peak, the Pykara River plunges in two spectacular cascades through dense Nilgiri forest — 55m and 61m of pure natural theatre. Declared a heritage site, the surrounding lake area is equally enchanting.</div>
+          <div class="place-meta">
+            <span class="star-row">★★★★☆</span>
+            <span class="tag">Waterfall</span>
+            <span class="tag">Heritage</span>
+          </div>
+          <a class="maps-link" href="https://maps.app.goo.gl/nfjEHcimkcE1hAgK8" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            Open in Google Maps
+          </a>
+          <div class="review-quote">
+            "Situated around 20-25 kms away from the city, this is the most picturesque place in Ooty — a must if you are visiting the Nilgiris."
+            <br><strong>— Verified Visitor Review</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- DAY 2 -->
+  <div class="day-block">
+    <div class="day-content">
+      <div class="day-header">
+        <div class="day-number">02</div>
+        <div class="day-meta">
+          <h2>Tea Estates & Silver Screens</h2>
+          <p>Saturday · 18 April 2026</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">Morning</div>
+          <div class="timeline-activity">🍳 <strong>Breakfast</strong> — Start the day right at the guesthouse with a hearty spread.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Mid-morning</div>
+          <div class="timeline-activity">🏞️ <strong><a href="https://maps.app.goo.gl/hesHb945VwWnjLbM9" target="_blank">Glenmorgan Dam</a></strong> — A hidden gem tucked 25km from Ooty into ancient tea estates. The winding drive through Glenmorgan's emerald plantations is a visual feast. The reservoir, surrounded by rolling hills and pine, is rarely crowded — a true Nilgiri secret.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Afternoon</div>
+          <div class="timeline-activity">🍛 <strong>Lunch at Guest House</strong> — Return for a relaxed homestyle lunch before the afternoon adventure.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Post-lunch</div>
+          <div class="timeline-activity">🎬 <strong><a href="https://maps.app.goo.gl/wjN7GqBUrKDUESvw5" target="_blank">9th Mile Shooting Point</a></strong> — Wenlock Downs at its finest. Vast rolling meadows stretching to the horizon, punctuated by pine and shola forest. This is where Bollywood fell in love with the Nilgiris — Kuch Kuch Hota Hai, DDLJ and hundreds of others were filmed on these very slopes. Climb the hillock for 360° panoramic views!</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Late afternoon</div>
+          <div class="timeline-activity">🛍️ <strong>Shopping Near Ooty</strong> — Browse the famous Ooty market for homemade chocolates, fresh eucalyptus oil, Nilgiri tea, hand-woven woollens and spices. Perfect souvenirs and gifts for everyone back home.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Evening</div>
+          <div class="timeline-activity">🌙 <strong>Evening Activities at Stay</strong> — A gentle evening of rest, laughter and togetherness.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-visual">
+      <div class="place-card">
+        <div style="width:100%;height:200px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1566438480900-0609be27a4be?w=600&q=80" alt="Glenmorgan Dam" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">Glenmorgan Dam & Tea Estate</div>
+          <div class="place-desc">A breathtakingly beautiful and secluded gem of the Nilgiris, Glenmorgan sits 25km from Ooty inside one of the oldest tea estates in the region. The serene reservoir, cool climate and total absence of crowds make it feel like a discovery all your own.</div>
+          <div class="place-meta">
+            <span class="star-row">★★★★☆</span>
+            <span class="tag">Hidden Gem</span>
+            <span class="tag">Tea Estate</span>
+          </div>
+          <a class="maps-link" href="https://maps.app.goo.gl/hesHb945VwWnjLbM9" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            Open in Google Maps
+          </a>
+          <div class="review-quote">
+            "The drive to Glenmorgan is beautiful — lush greenery, the tea estates are lovely to look at. A very nice, peaceful area completely devoid of tourists."
+            <br><strong>— Tripadvisor Traveller</strong>
+          </div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div style="width:100%;height:200px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80" alt="9th Mile Shooting Point" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">9th Mile Shooting Point (Wenlock Downs)</div>
+          <div class="place-desc">Vast parkland of sweeping green meadows, rolling Nilgiri hills and cinematic skies — this is where Bollywood discovered the Nilgiris. Hike up the hillock for a 360° view, take a horse ride, or simply sit on the grass and let the mountain breeze do the rest.</div>
+          <div class="place-meta">
+            <span class="star-row">★★★★★</span>
+            <span class="tag">Bollywood</span>
+            <span class="tag">Panoramic Views</span>
+          </div>
+          <a class="maps-link" href="https://maps.app.goo.gl/wjN7GqBUrKDUESvw5" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            Open in Google Maps
+          </a>
+          <div class="review-quote">
+            "If you really want to spend a long time at a single place near Ooty, this is the one. Spectacular views, cool breeze, and something magical in the air."
+            <br><strong>— Tripadvisor Traveller</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- DAY 3 -->
+  <div class="day-block">
+    <div class="day-content">
+      <div class="day-header">
+        <div class="day-number">03</div>
+        <div class="day-meta">
+          <h2>Worship, Boating & Bazaars</h2>
+          <p>Sunday · 19 April 2026</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">Morning</div>
+          <div class="timeline-activity">🍳 <strong>Breakfast</strong> — Another beautiful Nilgiri morning begins.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">10:00 AM</div>
+          <div class="timeline-activity">⛪ <strong><a href="https://maps.app.goo.gl/wJaQrCSTaeyQKez39" target="_blank">Tamil Congregation in Gudalur</a></strong> — A meaningful Sunday morning gathering with the local Tamil-speaking congregation. A moment of spiritual grounding amid the mountains, reminding us of the community that binds us wherever we travel.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Post-meeting</div>
+          <div class="timeline-activity">⛵ <strong><a href="https://maps.app.goo.gl/BFr5vRiSuVGwLmJd6" target="_blank">Ooty Boat House</a></strong> — The iconic Ooty Lake and its celebrated boathouse await! Pedal boats, motor boats, speed boats — choose your adventure on one of the most scenic lakes in South India. The Tamil Nadu Tourism Development Corporation manages excellent facilities here.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Afternoon / Evening</div>
+          <div class="timeline-activity">🛍️ <strong>Shopping in Ooty</strong> — An afternoon to hunt for treasures in Ooty's colourful markets. Handmade chocolates, aromatic teas, essential oils, spices and Toda tribal crafts make for wonderful memories and gifts.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Evening</div>
+          <div class="timeline-activity">🏡 <strong>Return to Stay</strong> — A final evening at the guesthouse. Time for reflection, shared stories, and grateful hearts.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-visual">
+      <div class="place-card">
+        <div style="width:100%;height:200px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1560179406-1c6c60e0dc76?w=600&q=80" alt="Church gathering" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">Gudalur Tamil Congregation</div>
+          <div class="place-desc">A Sunday morning service in the peaceful hill town of Gudalur. Nestled among the Nilgiris, worship here carries a unique serenity — where the songs echo among mountains and the congregation's warmth feels like home.</div>
+          <div class="place-meta">
+            <span class="tag">Worship</span>
+            <span class="tag">Community</span>
+          </div>
+          <a class="maps-link" href="https://maps.app.goo.gl/wJaQrCSTaeyQKez39" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+      <div class="place-card">
+        <div style="width:100%;height:200px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=600&q=80" alt="Ooty Lake Boathouse" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">Ooty Lake & Boat House</div>
+          <div class="place-desc">The crown jewel of Ooty, this 2.5km-long artificial lake was created in 1824 and remains one of Tamil Nadu's most beloved attractions. Motor boats, speed boats, pedal boats and family rafts glide across its shimmering waters, framed by the Nilgiri hills.</div>
+          <div class="place-meta">
+            <span class="star-row">★★★★☆</span>
+            <span class="tag">Boating</span>
+            <span class="tag">Family Fun</span>
+          </div>
+          <a class="maps-link" href="https://maps.app.goo.gl/BFr5vRiSuVGwLmJd6" target="_blank">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+            Open in Google Maps
+          </a>
+          <div class="review-quote">
+            "One of the most beautiful and clean lakes in Ooty. The scenic views from the boat are stunning — boating is absolutely worth the wait."
+            <br><strong>— Tripadvisor Traveller</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- DAY 4 -->
+  <div class="day-block">
+    <div class="day-content">
+      <div class="day-header">
+        <div class="day-number">04</div>
+        <div class="day-meta">
+          <h2>Farewell to the Nilgiris</h2>
+          <p>Monday · 20 April 2026</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">Morning</div>
+          <div class="timeline-activity">🌄 <strong>Final Morning</strong> — One last look at those misty hills. Pack up with hearts full of gratitude and luggage full of chocolates.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">10:00 AM</div>
+          <div class="timeline-activity">🚌 <strong>Departure for Bengaluru</strong> — The journey home begins. The mountains bid farewell as the convoy descends through tea gardens and forest roads.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Along the way</div>
+          <div class="timeline-activity">☕🍽️ <strong>Stops for Refreshments & Memories</strong> — Spontaneous chai breaks, photo stops, roadside snacks, and moments of pure joy. The drive home is as much a part of the experience as the destination itself. <br><br>Pull over wherever the view calls. Take that extra group photo. These are the moments that become stories.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">Evening</div>
+          <div class="timeline-activity">🏠 <strong>Arrive Home</strong> — Tired, happy, and carrying a piece of the Nilgiris in your hearts forever.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-visual">
+      <div class="place-card">
+        <div style="width:100%;height:320px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&q=80" alt="Ooty farewell" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="place-info">
+          <div class="place-name">The Return Journey</div>
+          <div class="place-desc">Every great journey deserves a memorable homecoming. The road from Ooty to Bengaluru passes through some of South India's most scenic landscapes — winding ghats, sun-dappled forests, and charming highway dhabas. Let the road surprise you one last time.</div>
+          <div class="place-meta">
+            <span class="tag">Scenic Drive</span>
+            <span class="tag">Memories</span>
+            <span class="tag">Family</span>
+          </div>
+          <div class="review-quote">
+            "The mountains of Ooty don't just fill your eyes — they fill your soul. Every family that visits leaves a little changed, a little more alive."
+            <br><strong>— A Fellow Traveller</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ═══ TRAVEL TIPS ═══ -->
+<section class="tips-section">
+  <div class="tips-inner">
+    <div class="section-label" style="color: rgba(240,217,181,0.7);">Before You Go</div>
+    <h2 class="section-title">Expert Travel Tips for Ooty in April</h2>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-icon">🌡️</div>
+        <div class="tip-title">April Weather</div>
+        <div class="tip-text">April in Ooty is pleasantly cool — expect 12°C to 22°C. Pack light woolens or jackets for mornings and evenings. Afternoons can be sunny and warm. Perfect family weather!</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">👟</div>
+        <div class="tip-title">Footwear</div>
+        <div class="tip-text">Comfortable walking shoes or sports shoes are a must — especially for Pykara Falls (100 steps down!) and the 9th Mile hillock. Avoid sandals or slippers for trail areas.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">📷</div>
+        <div class="tip-title">Photography</div>
+        <div class="tip-text">Golden hours (early morning and late afternoon) are spectacular in the Nilgiris. Carry a wide-angle lens if possible. Note: photography is restricted near Glenmorgan's restricted TNEB zones.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">💰</div>
+        <div class="tip-title">Carry Cash</div>
+        <div class="tip-text">Mobile networks are spotty in forest areas and at shooting points. Many small vendors and entry counters don't accept UPI. Carry sufficient cash for a smooth experience.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🎫</div>
+        <div class="tip-title">Entry Fees</div>
+        <div class="tip-text">9th Mile: ₹50/person. Boathouse: boats from ₹175/person. Pykara Lake boating from ₹770 (8-seater). Budget for entries and activities in advance for a stress-free trip.</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🛍️</div>
+        <div class="tip-title">What to Buy</div>
+        <div class="tip-text">Nilgiri tea, homemade chocolates, Toda tribal shawls, eucalyptus and nilgiri oils, fresh garden spices, and the beloved Ooty varkey biscuits. Buy in bulk — they make wonderful gifts!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <p>
+    <strong>Ooty Family Retreat · April 17–20, 2026</strong><br>
+    Crafted with love for an unforgettable family journey to the Queen of Hill Stations.<br>
+    <span style="font-size:0.75rem; opacity:0.6;">All map links open in Google Maps. Weather, entry fees and timings may vary — please confirm locally.</span>
+  </p>
+</footer>
+
+</body>
+</html>
